@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio Automation & Data</title>
+      <style>
+                * {
+                              margin: 0;
+                              padding: 0;
+                              box-sizing: border-box;
+                }
+
+                body {
+                              font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                              line-height: 1.6;
+                              color: #333;
+                              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                              min-height: 100vh;
+                }
+
+                .container {
+                              max-width: 1200px;
+                              margin: 0 auto;
+                              padding: 20px;
+                }
+
+                header {
+                              text-align: center;
+                              padding: 60px 20px;
+                              color: white;
+                }
+
+                header h1 {
+                              font-size: 3em;
+                              margin-bottom: 10px;
+                              text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+                }
+
+                header p {
+                              font-size: 1.3em;
+                              opacity: 0.9;
+                }
+
+                .content {
+                              background: white;
+                              border-radius: 15px;
+                              padding: 40px;
+                              margin: 20px 0;
+                              box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+                }
+
+                h2 {
+                              color: #667eea;
+                              margin-bottom: 20px;
+                              font-size: 2em;
+                              border-bottom: 3px solid #667eea;
+                              padding-bottom: 10px;
+                }
+
+                .project-grid {
+                              display: grid;
+                              grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                              gap: 30px;
+                              margin-top: 30px;
+                }
+
+                .project-card {
+                              background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+                              border-radius: 10px;
+                              padding: 25px;
+                              transition: transform 0.3s ease, box-shadow 0.3s ease;
+                              border-left: 5px solid #667eea;
+                }
+
+                .project-card:hover {
+                              transform: translateY(-5px);
+                              box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+                }
+
+                .project-card h3 {
+                              color: #764ba2;
+                              margin-bottom: 15px;
+                              font-size: 1.5em;
+                }
+
+                .project-card p {
+                              color: #555;
+                              margin-bottom: 15px;
+                }
+
+                .tag {
+                              display: inline-block;
+                              background: #667eea;
+                              color: white;
+                              padding: 5px 12px;
+                              border-radius: 20px;
+                              font-size: 0.85em;
+                              margin: 5px 5px 5px 0;
+                }
+
+                .skills {
+                              margin: 30px 0;
+                }
+
+                .skill-list {
+                              display: flex;
+                              flex-wrap: wrap;
+                              gap: 15px;
+                              margin-top: 20px;
+                }
+
+                .skill-item {
+                              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                              color: white;
+                              padding: 12px 20px;
+                              border-radius: 8px;
+                              font-weight: 500;
+                              box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+                }
+
+                footer {
+                              text-align: center;
+                              padding: 30px;
+                              color: white;
+                              margin-top: 40px;
+                }
+
+                .contact-btn {
+                              display: inline-block;
+                              background: white;
+                              color: #667eea;
+                              padding: 15px 35px;
+                              border-radius: 30px;
+                              text-decoration: none;
+                              font-weight: bold;
+                              margin-top: 20px;
+                              transition: transform 0.3s ease;
+                              box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+                }
+
+                .contact-btn:hover {
+                              transform: scale(1.05);
+                }
+
+                @media (max-width: 768px) {
+                              header h1 {
+                                                font-size: 2em;
+                              }
+
+                              .project-grid {
+                                                grid-template-columns: 1fr;
+                              }
+                }
+            </style>
+  </head>
+  <body>
+        <div class="container">
+                  <header>
+                                <h1>🚀 Portfolio Automation & Data</h1>
+                              <p>Spécialiste en Automation n8n et Data Engineering</p>
+                  </header>
+                
+                <div class="content">
+                            <h2>📊 À propos</h2>
+                            <p>Passionné par l'automatisation des processus et l'ingénierie des données, je développe des solutions innovantes qui optimisent les workflows et transforment les données en insights actionnables.</p>
+                </div>div>
+                
+                <div class="content">
+                            <h2>💼 Projets n8n</h2>
+                            <div class="project-grid">
+                                            <div class="project-card">
+                                                                <h3>🔄 Automatisation CRM</h3>
+                                                                <p>Workflow n8n pour synchroniser automatiquement les contacts entre plusieurs CRM et outils marketing.</p>
+                                                                <div>
+                                                                                          <span class="tag">n8n</span>span>
+                                                                                          <span class="tag">API</span>span>
+                                                                                          <span class="tag">CRM</span>span>
+                                                                </div>
+                                            </div>
+
+                                              <div class="project-card">
+                                                                    <h3>📧 Gestion des emails</h3>
+                                                                    <p>Pipeline intelligent pour trier, catégoriser et répondre automatiquement aux emails avec IA.</p>p>
+                                                                    <div>
+                                                                                              <span class="tag">n8n</span>span>
+                                                                                              <span class="tag">Gmail</span>span>
+                                                                                              <span class="tag">AI</span>span>
+                                                                    </div>
+                                              </div>
+
+                                              <div class="project-card">
+                                                                    <h3>📊 Reporting automatisé</h3>
+                                                                  <p>Génération automatique de rapports quotidiens avec collecte de données multi-sources.</p>
+                                                                  <div>
+                                                                                          <span class="tag">n8n</span>span>
+                                                                                          <span class="tag">Google Sheets</span>span>
+                                                                                          <span class="tag">Analytics</span>span>
+                                                                  </div>
+                                              </div>
+                            </div>
+                </div>
+                
+                <div class="content">
+                            <h2>🔧 Projets Data</h2>
+                            <div class="project-grid">
+                                            <div class="project-card">
+                                                                <h3>📈 Pipeline ETL</h3>
+                                                                <p>Pipeline de données robuste pour extraire, transformer et charger des données de multiples sources.</p>
+                                                                <div>
+                                                                                        <span class="tag">Python</span>span>
+                                                                                        <span class="tag">SQL</span>span>
+                                                                                        <span class="tag">ETL</span>span>
+                                                                </div>
+                                            </div>
+                                            
+                                            <div class="project-card">
+                                                                <h3>🎯 Dashboard Analytics</h3>
+                                                                <p>Tableau de bord interactif pour visualiser les KPIs et métriques business en temps réel.</p>
+                                                                <div>
+                                                                                        <span class="tag">Power BI</span>span>
+                                                                                        <span class="tag">SQL</span>span>
+                                                                                        <span class="tag">DAX</span>span>
+                                                                </div>
+                                            </div>
+                                            
+                                            <div class="project-card">
+                                                                <h3>🤖 Data Automation</h3>
+                                                                <p>Automatisation de la collecte et du nettoyage de données avec scripts Python.</p>
+                                                                <div>
+                                                                                        <span class="tag">Python</span>span>
+                                                                                        <span class="tag">Pandas</span>span>
+                                                                                        <span class="tag">Automation</span>span>
+                                                                </div>
+                                            </div>
+                            </div>
+                </div>
+                
+                <div class="content skills">
+                            <h2>🛠️ Compétences</h2>
+                            <div class="skill-list">
+                                            <div class="skill-item">n8n</div>
+                                            <div class="skill-item">Python</div>
+                                            <div class="skill-item">SQL</div>
+                                            <div class="skill-item">PostgreSQL</div>
+                                            <div class="skill-item">API REST</div>
+                                            <div class="skill-item">Power BI</div>
+                                            <div class="skill-item">Google Sheets</div>
+                                            <div class="skill-item">Pandas</div>
+                                            <div class="skill-item">ETL</div>
+                                            <div class="skill-item">Data Visualization</div>
+                                            <div class="skill-item">Automation</div>
+                                            <div class="skill-item">Webhooks</div>
+                            </div>
+                </div>
+                
+                <footer>
+                              <p>Intéressé par mes services d'automation et data engineering ?</p>p>
+                              <a href="mailto:contact@example.com" class="contact-btn">Me Contacter</a>a>
+                              <p style="margin-top: 20px; opacity: 0.8;">© 2026 Portfolio Automation & Data</p>p>
+                </footer>
+        </div>
+  </body>
+</html>html>
+                </footer></p></p></h3>
+                                                                    </div>
+                                                                </div></p></p></h1>
+                  </header>
+  </body>
+      </style></title>
+  </head>
